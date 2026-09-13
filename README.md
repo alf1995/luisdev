@@ -59,7 +59,12 @@ Mi enfoque es construir software **escalable, mantenible y eficiente**.
 ---
 
 ## 💼 Experiencia Profesional
-
+### 🏢 INDRA | Lima, Perú  
+**Full Stack Developer** | 2026 – Act.  
+- Refactorizando código para optimizar el rendimiento
+- Automatizando pipelines para la carga masiva de datos.
+- Desarrollé e integré APIs y módulos de monitoreo en tiempo real 
+  
 ### 🏢 IMPORT EXPORT TOOLS | Lima, Perú  
 **Full Stack Developer** | 2022 – 2026  
 - Desarrollo y optimización de módulos ERP  
